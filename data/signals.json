@@ -1,11 +1,5 @@
 {
-  "last_scan": "27-11-2026 14:42:06",
+  "last_scan": "30-11-2026 09:25:05",
   "buy": [],
-  "sell": [
-    {
-      "symbol": "GODREJPROP",
-      "signal": "SELL",
-      "price": 1958.5
-    }
-  ]
+  "sell": []
 }
