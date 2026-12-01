@@ -1,5 +1,11 @@
 {
-  "last_scan": "30-11-2026 14:40:28",
+  "last_scan": "01-12-2026 10:15:56",
   "buy": [],
-  "sell": []
+  "sell": [
+    {
+      "symbol": "PHOENIXLTD",
+      "signal": "SELL",
+      "price": 2277.2
+    }
+  ]
 }
