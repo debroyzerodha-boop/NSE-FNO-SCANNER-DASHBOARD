@@ -1,11 +1,5 @@
 {
-  "last_scan": "01-12-2026 12:27:58",
-  "buy": [
-    {
-      "symbol": "JSWENERGY",
-      "signal": "BUY",
-      "price": 493.3
-    }
-  ],
+  "last_scan": "01-12-2026 14:57:05",
+  "buy": [],
   "sell": []
 }
