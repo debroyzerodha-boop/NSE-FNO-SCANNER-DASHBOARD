@@ -1,10 +1,15 @@
 {
-  "last_scan": "04-12-2026 11:46:54",
+  "last_scan": "04-12-2026 13:14:52",
   "buy": [
+    {
+      "symbol": "IDFCFIRSTB",
+      "signal": "BUY",
+      "price": 87.08
+    },
     {
       "symbol": "WIPRO",
       "signal": "BUY",
-      "price": 192.78
+      "price": 192.92
     }
   ],
   "sell": []
