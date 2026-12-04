@@ -1,5 +1,11 @@
 {
-  "last_scan": "04-12-2026 10:45:46",
-  "buy": [],
+  "last_scan": "04-12-2026 11:46:54",
+  "buy": [
+    {
+      "symbol": "WIPRO",
+      "signal": "BUY",
+      "price": 192.78
+    }
+  ],
   "sell": []
 }
