@@ -1,11 +1,5 @@
 {
-  "last_scan": "07-12-2026 13:09:20",
-  "buy": [
-    {
-      "symbol": "INFY",
-      "signal": "BUY",
-      "price": 1219.0
-    }
-  ],
+  "last_scan": "07-12-2026 14:40:04",
+  "buy": [],
   "sell": []
 }
