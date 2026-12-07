@@ -1,11 +1,5 @@
 {
-  "last_scan": "04-12-2026 15:24:35",
-  "buy": [
-    {
-      "symbol": "TECHM",
-      "signal": "BUY",
-      "price": 916.9
-    }
-  ],
+  "last_scan": "07-12-2026 09:24:21",
+  "buy": [],
   "sell": []
 }
