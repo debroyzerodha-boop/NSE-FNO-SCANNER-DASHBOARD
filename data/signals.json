@@ -1,11 +1,11 @@
 {
-  "last_scan": "09-12-2026 11:13:20",
-  "buy": [],
-  "sell": [
+  "last_scan": "09-12-2026 12:49:55",
+  "buy": [
     {
-      "symbol": "NCC",
-      "signal": "SELL",
-      "price": 123.34
+      "symbol": "HDFCAMC",
+      "signal": "BUY",
+      "price": 2675.6
     }
-  ]
+  ],
+  "sell": []
 }
