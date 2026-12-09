@@ -1,10 +1,10 @@
 {
-  "last_scan": "09-12-2026 12:49:55",
+  "last_scan": "09-12-2026 14:53:39",
   "buy": [
     {
-      "symbol": "HDFCAMC",
+      "symbol": "APOLLOTYRE",
       "signal": "BUY",
-      "price": 2675.6
+      "price": 428.65
     }
   ],
   "sell": []
