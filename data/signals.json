@@ -1,11 +1,5 @@
 {
-  "last_scan": "10-12-2026 10:04:34",
-  "buy": [
-    {
-      "symbol": "MOTHERSON",
-      "signal": "BUY",
-      "price": 172.87
-    }
-  ],
+  "last_scan": "10-12-2026 11:51:56",
+  "buy": [],
   "sell": []
 }
