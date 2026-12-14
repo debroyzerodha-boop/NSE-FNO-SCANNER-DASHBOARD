@@ -1,5 +1,11 @@
 {
-  "last_scan": "14-12-2026 12:13:10",
+  "last_scan": "14-12-2026 14:46:46",
   "buy": [],
-  "sell": []
+  "sell": [
+    {
+      "symbol": "BOSCHLTD",
+      "signal": "SELL",
+      "price": 57335.0
+    }
+  ]
 }
