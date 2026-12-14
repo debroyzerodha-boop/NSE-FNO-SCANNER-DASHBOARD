@@ -1,11 +1,5 @@
 {
-  "last_scan": "14-12-2026 10:08:23",
+  "last_scan": "14-12-2026 12:13:10",
   "buy": [],
-  "sell": [
-    {
-      "symbol": "HEROMOTOCO",
-      "signal": "SELL",
-      "price": 5218.0
-    }
-  ]
+  "sell": []
 }
